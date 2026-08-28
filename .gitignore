@@ -1,0 +1,15 @@
+# Segredos e etiquetas com dados de clientes
+server/.env
+server/data/
+server/test-data*/
+server/tunnel-url.txt
+*.log
+*.zip
+
+# Dependencias podem ser recriadas por npm install
+server/node_modules/
+
+# Artefatos locais de validacao que contem dados pessoais
+app/TikTok-*-preview*.png
+app/preview-*/
+app/*-check*.exe
